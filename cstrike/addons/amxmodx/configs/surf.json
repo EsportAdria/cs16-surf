@@ -1,0 +1,25 @@
+{
+	"server": {
+		"time_limit": 30,
+		"air_acceleration": 100,
+		"max_speed": 2000,
+		"auto_bunnyhop": true
+	},
+	"players": {
+		"damage": false,
+		"collisions": false,
+		"weapon": "knife",
+		"respawn_delay": 1.0
+	},
+	"timer": {
+		"enabled": true,
+		"clock": true,
+		"start_at_spawn": true,
+		"announce": true,
+		"outlines": true,
+		"places": 10
+	},
+	"checkpoints": {
+		"enabled": true
+	}
+}
