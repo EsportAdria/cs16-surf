@@ -7,7 +7,7 @@
 #include <reapi>
 #include <json>
 
-#define VERSION "1.0.0-ea.1"
+#define VERSION "1.0.0-ea.2"
 
 const TASK_CLOCK = 5100;
 const TASK_OUTLINE = 5101;

@@ -8,7 +8,8 @@ root=$(realpath "$(dirname "$0")/..")
 stage=$(mktemp -d); trap 'rm -rf "$stage"' EXIT
 cp -r "$root/cstrike/addons" "$stage/"
 base=$stage/addons/amxmodx
-mkdir -p "$base/plugins"
+mkdir -p "$base/plugins" "$base/scripting/ea_surf"
+cp "$root/LICENSE" "$base/scripting/ea_surf/"
 docker run --rm --user "$(id -u):$(id -g)" -v "$base:/plugin" --entrypoint /bin/bash "$image" -ec '
   cp -r /opt/cs16-addons/addons/amxmodx/scripting /tmp/compiler
   cp /plugin/scripting/ea_surf.sma /tmp/compiler/
